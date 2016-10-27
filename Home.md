@@ -1,19 +1,20 @@
-# Tietorakenteiden harjoitustyö periodi 1, syksy 2016
+# Tietorakenteiden harjoitustyö periodi 2, syksy 2016
 ## Ohjaaja
 
-* Noora Imberg (imberg at cs.helsinki.fi)
+* Kalle Ilves (kalle.ilves(at)helsinki.fi)
 
 ## Aloitustilaisuus
-Kaikille pakollinen aloitustilaisuus tiistaina 6.9. klo 16-18 luokassa D122. Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
+Kaikille pakollinen aloitustilaisuus tiistaina 25.10. klo 16-18 luokassa B121. Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
 
 ## IRC
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
+* Ajat sovitaan aloitustilaisuudessa
 * Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
 
 ## Demotilaisuus
-[Demotilaisuus](Demotilaisuus) ti 18.10. klo 13-> ja klo 16-> salissa B119. Jos ajat eivät sovi, ota yhteyttä niin sovitaan muu aika jolloin voit tulla näyttämään työtäsi.  
+[Demotilaisuus](Demotilaisuus) TBA.  
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
