@@ -10,7 +10,7 @@ Kaikille pakollinen aloitustilaisuus tiistaina 25.10. klo 16-18 luokassa B121. J
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
-* Ajat sovitaan aloitustilaisuudessa
+* Perjantaisin klo 14-15 luokassa BK107
 * Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
 
 ## Demotilaisuus
