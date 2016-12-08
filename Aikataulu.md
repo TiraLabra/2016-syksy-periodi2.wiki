@@ -52,7 +52,7 @@
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
    * Toinen vertaisarviointi tehtynä
 
-## Demotilaisuus ti 13.12. TBA
+## Demotilaisuus ke 14.12. TBA
 
 # LOPULLINEN PALAUTUS perjantai 16.12. klo 10:00
 * Dokumentaatio: 
