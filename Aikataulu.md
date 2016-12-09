@@ -52,7 +52,7 @@
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
    * Toinen vertaisarviointi tehtynä
 
-## Demotilaisuus ke 14.12. luokassa DK117
+## Demotilaisuus ke 14.12 klo 16-18 luokassa DK117
 
 # LOPULLINEN PALAUTUS perjantai 16.12. klo 10:00
 * Dokumentaatio: 
